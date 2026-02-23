@@ -1,0 +1,31 @@
+# ===== 基础 Web 服务 =====
+fastapi
+uvicorn
+python-multipart
+
+# ===== LangChain 1.x 体系 =====
+langchain>=1.2.0
+langchain-core
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-text-splitters
+
+# ===== 向量数据库 =====
+chromadb
+
+# ===== 本地 embedding =====
+sentence-transformers
+torch
+
+# ===== 文档解析 =====
+pypdf
+python-docx
+lxml
+
+# ===== Hybrid Search =====
+rank-bm25
+
+# ===== 工具库 =====
+numpy
+tqdm
